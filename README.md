@@ -1,14 +1,53 @@
-# Week 1 - Data Entry Analysis (Excel / Google Sheets)
+# 📋 Data Entry Analysis
 
-**Deliverable:** 
-`Week1_Data_Entry_Analysis.xlsx` 
-(3 sheets: Summary with KPIs/charts, Clean_Data with formula columns, Cleaning_Log).
-Data cleaning steps: duplicate removal (30),
-trim + proper-case text, unified date formats,
-outlier flagging (records>1000, hours>12), 
-median imputation by department, placeholders for missing city/phone.
+> **Week 1** · Data Analytics Internship · Next Gen Software Hub Pvt. Ltd.
 
-Excel features used: SUM, COUNTIF(S), SUMIF, AVERAGEIF, MEDIAN, STDEV, MIN/MAX, IFERROR, number/date formats, filters, freeze panes, bar charts.
-- `raw_data_entry.csv` (messy input, 530 rows) -> `clean_data_entry.csv` (500 rows)
-- Google Sheets: File -> Import -> upload the .xlsx (formulas and charts carry over).
-- Rebuild: `python generate_raw_data.py && python clean_and_analyze.py`
+Cleaning raw data entry records and summarising them in Excel / Google Sheets.
+
+## 🎯 Objective
+[One line: the question this project answers]
+
+## 🛠️ Tools
+Excel / Google Sheets
+
+## 🗂️ Dataset
+- **Source:** [link or "sample data"]
+- **Size:** [rows] rows × [columns] columns
+- **Key columns:** [names]
+
+## ⚙️ Approach
+1. Imported the raw data
+2. Removed duplicates, fixed formats and handled blank cells
+3. Summarised with formulas and pivot tables
+4. Built charts
+
+## 📸 Screenshots
+
+### Raw data
+![Raw data](screenshots/01_raw_data.png)
+
+### Cleaned data
+![Cleaned data](screenshots/02_cleaned_data.png)
+
+### Pivot table and charts
+![Pivot table and charts](screenshots/03_summary.png)
+
+## 💡 Key Insights
+- [Finding with a number]
+- [Finding with a number]
+- [Recommendation]
+
+## ▶️ How to Run
+Open `Data_Entry_Analysis.xlsx` in Excel or upload it to Google Sheets.
+
+## 📁 Project Structure
+```text
+Week1_Data_Entry_Analysis/
+├── README.md
+├── data/raw_data.xlsx
+├── Data_Entry_Analysis.xlsx
+└── screenshots/
+```
+
+## 👤 Author
+**Vansh Bansal**, B.Tech CSE, Haridwar University
