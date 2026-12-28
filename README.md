@@ -24,15 +24,11 @@ Python (pandas, NumPy, openpyxl), Excel
 6. Built a workbook with KPI formulas, summaries, charts and a cleaning log
 
 ## 📸 Screenshots
+<img width="1636" height="880" alt="Screenshot 2026-12-13 164917" src="https://github.com/user-attachments/assets/9213e242-2997-4f2a-ad2a-4f1deb6326ac" />
+<img width="1637" height="878" alt="Screenshot 2026-12-13 164938" src="https://github.com/user-attachments/assets/cce594d6-7918-4677-b070-1ba5b16b79a5" />
+<img width="1856" height="646" alt="Screenshot 2026-12-13 164625" src="https://github.com/user-attachments/assets/0ade1e37-88d0-4776-b8e7-33a8e170733b" />
+<img width="1327" height="616" alt="Screenshot 2026-12-13 164547" src="https://github.com/user-attachments/assets/65c768b4-0ea9-4331-85df-2420cd7b647f" />
 
-### Raw data
-![Raw data](screenshots/01_raw_data.png)
-
-### Cleaned data
-![Cleaned data](screenshots/02_cleaned_data.png)
-
-### Summary sheet
-![Summary sheet](screenshots/03_summary.png)
 
 ## 💡 Key Insights
 - 119,260 records entered with 6,239 errors: **94.8% accuracy**
