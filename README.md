@@ -2,24 +2,26 @@
 
 > **Week 1** · Data Analytics Internship · Next Gen Software Hub Pvt. Ltd.
 
-Cleaning raw data entry records and summarising them in Excel / Google Sheets.
+Cleaning messy data entry records with Python and summarising them in an Excel workbook.
 
 ## 🎯 Objective
-[One line: the question this project answers]
+Turn inconsistent entry records into clean data and measure output and accuracy by department and city.
 
 ## 🛠️ Tools
-Excel / Google Sheets
+Python (pandas, NumPy, openpyxl), Excel
 
 ## 🗂️ Dataset
-- **Source:** [link or "sample data"]
-- **Size:** [rows] rows × [columns] columns
-- **Key columns:** [names]
+- **Source:** synthetic sample data (`src/generate_raw_data.py`)
+- **Size:** 530 raw rows, 500 clean rows, 9 columns
+- **Key columns:** Employee_Name, Department, City, Entry_Date, Records_Entered, Errors_Found, Hours_Worked
 
 ## ⚙️ Approach
-1. Imported the raw data
-2. Removed duplicates, fixed formats and handled blank cells
-3. Summarised with formulas and pivot tables
-4. Built charts
+1. Removed 30 exact duplicates
+2. Trimmed spaces and standardised letter case
+3. Unified two date formats
+4. Treated impossible values (Records > 1000, Hours > 12) as missing
+5. Filled numeric gaps with department medians
+6. Built a workbook with KPI formulas, summaries, charts and a cleaning log
 
 ## 📸 Screenshots
 
@@ -29,24 +31,33 @@ Excel / Google Sheets
 ### Cleaned data
 ![Cleaned data](screenshots/02_cleaned_data.png)
 
-### Pivot table and charts
-![Pivot table and charts](screenshots/03_summary.png)
+### Summary sheet
+![Summary sheet](screenshots/03_summary.png)
 
 ## 💡 Key Insights
-- [Finding with a number]
-- [Finding with a number]
-- [Recommendation]
+- 119,260 records entered with 6,239 errors: **94.8% accuracy**
+- Marketing entered the most records (23,489) and Sales the fewest (17,203)
+- Operations had the highest accuracy (95.3%)
+- Roorkee had the lowest city accuracy (93.8%), a good place to start quality checks
 
 ## ▶️ How to Run
-Open `Data_Entry_Analysis.xlsx` in Excel or upload it to Google Sheets.
+Run all commands from the repository root.
+
+```bash
+pip install -r requirements.txt
+python src/clean_and_analyze.py   # rebuilds clean data and workbook
+# Or just open output/Week1_Data_Entry_Analysis.xlsx
+```
 
 ## 📁 Project Structure
 ```text
-Week1_Data_Entry_Analysis/
-├── README.md
-├── data/raw_data.xlsx
-├── Data_Entry_Analysis.xlsx
-└── screenshots/
+Introduction-to-Data-Analytics/
+├── data/          raw and cleaned CSVs
+├── src/           generator and cleaning scripts
+├── output/        Excel workbook
+├── screenshots/
+├── requirements.txt
+└── README.md
 ```
 
 ## 👤 Author
